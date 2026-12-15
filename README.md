@@ -1,6 +1,6 @@
 # ResearchVerse User Evaluation Dataset
 
-De-identified survey dataset supporting the paper *"A Formative Evaluation of a Role-Adaptive, AI-Assisted Platform for Academic Research Lifecycle Management"* by Samrat Shrestha, Yusuf Sermet, and Ibrahim Demir (Tulane University).
+De-identified survey dataset supporting the paper *"A Formative Evaluation of a Role-Adaptive, AI-Assisted Platform for Academic Research Lifecycle Management"* by the [Hydroinformatics Lab (IHI Lab) at Tulane University](https://hydroinformatics.tulane.edu/).
 
 ## Files
 
