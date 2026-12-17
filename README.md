@@ -24,6 +24,7 @@ Participants were recruited on Prolific and completed the evaluation instrument 
 | Figure 6 (item-level agreement rates across Blocks 3 to 6) | `Q_TAM_1` to `Q_TAM_5`, `Q_AI_Eval_1` to `Q_AI_Eval_7`, `Q_Viz_Eval_1` to `Q_Viz_Eval_5`, `Q_UI_Role_1` to `Q_UI_Role_3` |
 | Section 4.5 and Figure 7 (ranked adoption barriers) | `Q_Barriers`, `Q_Barriers_7_TEXT` |
 | Section 4.6 and Table 6 (inductive thematic coding and prior comparable tools) | `Q_Most_Useful`, `Q_Improvements`, `Q_AI_Concerns`, `Q_AI_Concerns_1_TEXT`, `Q_Comparable`, `Q_Comparable_1_TEXT` |
+| Appendix A and Table A1 (verbatim survey prompts and options) | Row 2 of `researchverse_survey_deidentified.csv` |
 
 ## Column guide: `researchverse_survey_deidentified.csv`
 
