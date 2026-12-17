@@ -63,7 +63,3 @@ Row 2 of the CSV contains the exact prompt shown to participants in Qualtrics fo
 ## Ethics and privacy
 
 This evaluation was reviewed and granted an exempt determination by the Tulane University Social-Behavioral Institutional Review Board (Protocol #2026-1368). The survey collected no names, Prolific IDs, or other direct personal identifiers.
-
-## Citation
-
-If you use this dataset, please cite the paper: *A Formative Evaluation of a Role-Adaptive, AI-Assisted Platform for Academic Research Lifecycle Management* (manuscript under review), Hydroinformatics Lab (HI Lab), Tulane University.
