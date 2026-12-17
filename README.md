@@ -58,7 +58,7 @@ Row 2 of the CSV contains the exact prompt shown to participants in Qualtrics fo
 ## Not included
 
 - The single excluded submission that failed `Q_Attention_Check` is not included in `researchverse_survey_deidentified.csv`.
-- Platform source code, private laboratory schemas, and walkthrough video files are not included in this repository.
+- Platform source code, database queries, and walkthrough video files are not included in this repository.
 
 ## Ethics and privacy
 
